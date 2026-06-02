@@ -1,0 +1,13 @@
+{
+    "configurations": [
+        {
+            "name": "Python Debugger: Module",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "pytest",
+            "args": [
+                "tests/test_concurrency.py::test_single_worker_can_run_multiple_runs_concurrently"
+            ]
+        }
+    ]
+}
